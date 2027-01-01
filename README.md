@@ -13,8 +13,8 @@ Laboratorio de **mantenimiento predictivo con Machine Learning**: monitoreo de c
 ## Proyectos
 | Proyecto | Carpeta | Estado | Resultado |
 |---|---|---|---|
-| Regresión lineal simple | `9_Predicción_Regresión_líneal_simple.ipynb` (raíz) | Práctica | |
-| Autoencoder reductores y rodamientos | `Copia_de_Copia_de_Autoencoder_reductores_y_rodamientos.ipynb` (raíz) | Prototipo sintético | |
+| Regresión lineal simple | notebooks/01-fundamentos/09_regresion-lineal-simple.ipynb | Práctica | |
+| Autoencoder reductores y rodamientos | notebooks/02-anomalias/autoencoder-reductores-rodamientos.ipynb | Prototipo sintético | |
 | Ruta manual + umbrales | notebooks/04-proyectos-planta | En curso | |
 | Anomalías (PCA + Isolation Forest) | notebooks/02-anomalias | En curso | |
 | Autoencoder de motores | notebooks/02-anomalias | Prototipo sintético | |
