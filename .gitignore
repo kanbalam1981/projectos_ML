@@ -1,0 +1,26 @@
+# Datos de planta y pesados: van a Drive, nunca a GitHub
+data/raw/*
+!data/raw/.gitkeep
+*.xlsx
+*.xls
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.db
+*.sqlite
+# Secretos
+.env
+*.key
+token*.json
+credentials*.json
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+# Sistema
+.DS_Store
+Thumbs.db
